@@ -56,7 +56,7 @@ Developers skip most ads, block many of them, and trust what their peers read. T
 *Developer newsletters that accept sponsors, from broad tech to single language.*
 
 - [TLDR](https://advertise.tldr.tech) - Daily tech newsletters with dedicated sponsor slots by topic.
-- [Cooperpress](https://cooperpress.com) - Publisher of JavaScript Weekly, Node Weekly, Postgres Weekly, and other language newsletters.
+- [Cooperpress](https://cooperpress.com) - Publisher of JavaScript Weekly, Node Weekly, and other weekly newsletters by language.
 - [Console](https://console.dev) - Weekly newsletter reviewing developer tools.
 - [Bytes](https://bytes.dev) - JavaScript newsletter with a sponsor slot in each issue.
 - [Pointer](https://www.pointer.io) - Weekly reading list for engineering leaders.
